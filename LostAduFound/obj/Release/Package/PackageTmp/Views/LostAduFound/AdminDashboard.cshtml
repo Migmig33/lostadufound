@@ -1,0 +1,137 @@
+﻿@{
+    Layout = "~/Views/Shared/LostAduFoundLayout.cshtml";
+}
+
+<div  ng-init="initAdminDashboardFunc()" class="min-h-screen bg-slate-100">
+
+    <div class="bg-white border-b border-slate-200 sticky top-0 z-20">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-11 h-11 bg-blue-950 rounded-2xl flex items-center justify-center">
+                    <span class="text-white font-bold text-xl">L</span>
+                </div>
+                <div>
+                    <h1 class="font-bold text-blue-950 text-xl">LostAduFound Admin</h1>
+                    <p class="text-xs text-slate-500">System Management Panel</p>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-3">
+                <a href="/LostAduFound/HomePage" class="bg-white border border-slate-300 hover:bg-slate-50 text-slate-700 px-5 py-2.5 rounded-xl font-semibold">
+                    View Site
+                </a>
+
+                <button ng-click="logoutFunc()" class="bg-blue-950 hover:bg-blue-900 text-white px-5 py-2.5 rounded-xl font-semibold shadow-sm">
+                    Logout
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 py-8 grid grid-cols-1 lg:grid-cols-5 gap-6">
+
+        <aside class="lg:col-span-1">
+            <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-5 sticky top-28">
+                <div class="pb-5 border-b border-slate-200">
+                    <p class="text-xs text-slate-500">Signed in as</p>
+                    <h2 class="text-lg font-bold text-slate-900">{{user.full_name}}</h2>
+                    <p class="text-xs text-slate-500 mt-1">{{user.email}}</p>
+                </div>
+
+                <nav class="mt-5 space-y-2">
+                    <a href="/LostAduFound/AdminDashboard" class="block bg-blue-950 text-white px-4 py-3 rounded-xl font-semibold">
+                        Dashboard
+                    </a>
+
+                    <a href="/LostAduFound/AdminItemsPage" class="block hover:bg-slate-100 text-slate-700 px-4 py-3 rounded-xl font-semibold">
+                        Item Reports
+                    </a>
+
+                    <a href="/LostAduFound/AdminClaimsPage" class="block hover:bg-slate-100 text-slate-700 px-4 py-3 rounded-xl font-semibold">
+                        Claims
+                    </a>
+
+                    <a href="/LostAduFound/AdminUsersPage" class="block hover:bg-slate-100 text-slate-700 px-4 py-3 rounded-xl font-semibold">
+                        Users
+                    </a>
+                </nav>
+            </div>
+        </aside>
+
+        <main class="lg:col-span-4 space-y-6">
+            <div>
+                <h1 class="text-3xl font-bold text-slate-900">Admin Dashboard</h1>
+                <p class="text-slate-500 mt-1">Monitor reports, claims, users, and returned items.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5">
+                <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-6">
+                    <p class="text-sm text-slate-500">Total Users</p>
+                    <h2 class="text-4xl font-bold text-blue-950 mt-3">{{dashboardStats.totalUsers || 0}}</h2>
+                    <p class="text-xs text-slate-400 mt-2">Registered accounts</p>
+                </div>
+
+                <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-6">
+                    <p class="text-sm text-slate-500">Total Items</p>
+                    <h2 class="text-4xl font-bold text-blue-950 mt-3">{{dashboardStats.totalItems || 0}}</h2>
+                    <p class="text-xs text-slate-400 mt-2">Lost and found reports</p>
+                </div>
+
+                <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-6">
+                    <p class="text-sm text-slate-500">Pending Items</p>
+                    <h2 class="text-4xl font-bold text-amber-600 mt-3">{{dashboardStats.pendingItems || 0}}</h2>
+                    <p class="text-xs text-slate-400 mt-2">Needs approval</p>
+                </div>
+
+                <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-6">
+                    <p class="text-sm text-slate-500">Pending Claims</p>
+                    <h2 class="text-4xl font-bold text-red-600 mt-3">{{dashboardStats.pendingClaims || 0}}</h2>
+                    <p class="text-xs text-slate-400 mt-2">Needs verification</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 xl:grid-cols-3 gap-5">
+                <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-6">
+                    <p class="text-sm text-slate-500">Lost Items</p>
+                    <h2 class="text-3xl font-bold text-red-600 mt-3">{{dashboardStats.lostItems || 0}}</h2>
+                </div>
+
+                <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-6">
+                    <p class="text-sm text-slate-500">Found Items</p>
+                    <h2 class="text-3xl font-bold text-green-600 mt-3">{{dashboardStats.foundItems || 0}}</h2>
+                </div>
+
+                <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-6">
+                    <p class="text-sm text-slate-500">Returned Items</p>
+                    <h2 class="text-3xl font-bold text-blue-600 mt-3">{{dashboardStats.returnedItems || 0}}</h2>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-6">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                    <div>
+                        <h2 class="text-xl font-bold text-slate-900">Quick Actions</h2>
+                        <p class="text-sm text-slate-500">Manage the most important system tasks.</p>
+                    </div>
+                </div>
+
+                <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <a href="/LostAduFound/AdminItemsPage" class="p-5 rounded-2xl border border-slate-200 hover:bg-slate-50 transition">
+                        <h3 class="font-bold text-slate-900">Review Item Reports</h3>
+                        <p class="text-sm text-slate-500 mt-1">Approve or reject student item posts.</p>
+                    </a>
+
+                    <a href="/LostAduFound/AdminClaimsPage" class="p-5 rounded-2xl border border-slate-200 hover:bg-slate-50 transition">
+                        <h3 class="font-bold text-slate-900">Verify Claims</h3>
+                        <p class="text-sm text-slate-500 mt-1">Check proof details and return items.</p>
+                    </a>
+
+                    <a href="/LostAduFound/AdminUsersPage" class="p-5 rounded-2xl border border-slate-200 hover:bg-slate-50 transition">
+                        <h3 class="font-bold text-slate-900">Manage Users</h3>
+                        <p class="text-sm text-slate-500 mt-1">View students and admin accounts.</p>
+                    </a>
+                </div>
+            </div>
+        </main>
+    </div>
+</div>

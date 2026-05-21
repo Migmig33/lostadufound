@@ -1,0 +1,370 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|c:\\users\\me\\onedrive\\desktop\\skul\\adu_lostnfound\\lostadufound\\lostadufound\\views\\lostadufound\\registerpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|solutionrelative:lostadufound\\views\\lostadufound\\registerpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\lostadufound\\views\\lostadufound\\homepage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|solutionrelative:lostadufound\\views\\lostadufound\\homepage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\lostadufound\\scripts\\angularscript\\controller.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|solutionrelative:lostadufound\\scripts\\angularscript\\controller.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\lostadufound\\views\\lostadufound\\reportpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|solutionrelative:lostadufound\\views\\lostadufound\\reportpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\lostadufound\\controllers\\lostadufoundcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|solutionrelative:lostadufound\\controllers\\lostadufoundcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\lostadufound\\views\\lostadufound\\adminclaimspage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|solutionrelative:lostadufound\\views\\lostadufound\\adminclaimspage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\lostadufound\\scripts\\angularscript\\service.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|solutionrelative:lostadufound\\scripts\\angularscript\\service.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\lostadufound\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|solutionrelative:lostadufound\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\lostadufound\\views\\shared\\lostadufoundlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|solutionrelative:lostadufound\\views\\shared\\lostadufoundlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\lostadufound\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|solutionrelative:lostadufound\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\lostadufound\\views\\lostadufound\\adminitemspage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|solutionrelative:lostadufound\\views\\lostadufound\\adminitemspage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\lostadufound\\views\\lostadufound\\adminuserspage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|solutionrelative:lostadufound\\views\\lostadufound\\adminuserspage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\lostadufound\\views\\lostadufound\\admindashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|solutionrelative:lostadufound\\views\\lostadufound\\admindashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\lostadufound\\models\\context\\db_context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|solutionrelative:lostadufound\\models\\context\\db_context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\lostadufound\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|solutionrelative:lostadufound\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\lostadufound\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|solutionrelative:lostadufound\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\lostadufound\\models\\tables\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|solutionrelative:lostadufound\\models\\tables\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\lostadufound\\views\\lostadufound\\loginpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|solutionrelative:lostadufound\\views\\lostadufound\\loginpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\lostadufound\\scripts\\angularscript\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|solutionrelative:lostadufound\\scripts\\angularscript\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\lostadufound\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E70B4140-3E6F-41EE-B539-F13072FB838A}|LostAduFound\\LostAduFound.csproj|solutionrelative:lostadufound\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{809f6ff3-8092-454a-8003-6d4091f9b5bb}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:24:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{65ddf8c3-8f89-4077-a6c6-dbb8853aab13}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:31:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:30:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminItemsPage.cshtml",
+              "DocumentMoniker": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Views\\LostAduFound\\AdminItemsPage.cshtml",
+              "RelativeDocumentMoniker": "LostAduFound\\Views\\LostAduFound\\AdminItemsPage.cshtml",
+              "ToolTip": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Views\\LostAduFound\\AdminItemsPage.cshtml",
+              "RelativeToolTip": "LostAduFound\\Views\\LostAduFound\\AdminItemsPage.cshtml",
+              "ViewState": "AgIAALoAAAAAAAAAAAAAAM4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T09:38:32.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Global.asax.cs",
+              "RelativeDocumentMoniker": "LostAduFound\\Global.asax.cs",
+              "ToolTip": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Global.asax.cs",
+              "RelativeToolTip": "LostAduFound\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T09:17:28.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminUsersPage.cshtml",
+              "DocumentMoniker": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Views\\LostAduFound\\AdminUsersPage.cshtml",
+              "RelativeDocumentMoniker": "LostAduFound\\Views\\LostAduFound\\AdminUsersPage.cshtml",
+              "ToolTip": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Views\\LostAduFound\\AdminUsersPage.cshtml",
+              "RelativeToolTip": "LostAduFound\\Views\\LostAduFound\\AdminUsersPage.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T07:41:38.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminClaimsPage.cshtml",
+              "DocumentMoniker": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Views\\LostAduFound\\AdminClaimsPage.cshtml",
+              "RelativeDocumentMoniker": "LostAduFound\\Views\\LostAduFound\\AdminClaimsPage.cshtml",
+              "ToolTip": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Views\\LostAduFound\\AdminClaimsPage.cshtml",
+              "RelativeToolTip": "LostAduFound\\Views\\LostAduFound\\AdminClaimsPage.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T07:41:06.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AdminDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Views\\LostAduFound\\AdminDashboard.cshtml",
+              "RelativeDocumentMoniker": "LostAduFound\\Views\\LostAduFound\\AdminDashboard.cshtml",
+              "ToolTip": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Views\\LostAduFound\\AdminDashboard.cshtml",
+              "RelativeToolTip": "LostAduFound\\Views\\LostAduFound\\AdminDashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T07:40:21.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "LostAduFound\\App_Start\\RouteConfig.cs",
+              "ToolTip": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "LostAduFound\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T07:16:23.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReportPage.cshtml",
+              "DocumentMoniker": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Views\\LostAduFound\\ReportPage.cshtml",
+              "RelativeDocumentMoniker": "LostAduFound\\Views\\LostAduFound\\ReportPage.cshtml",
+              "ToolTip": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Views\\LostAduFound\\ReportPage.cshtml",
+              "RelativeToolTip": "LostAduFound\\Views\\LostAduFound\\ReportPage.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAE4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T07:11:14.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomePage.cshtml",
+              "DocumentMoniker": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Views\\LostAduFound\\HomePage.cshtml",
+              "RelativeDocumentMoniker": "LostAduFound\\Views\\LostAduFound\\HomePage.cshtml",
+              "ToolTip": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Views\\LostAduFound\\HomePage.cshtml",
+              "RelativeToolTip": "LostAduFound\\Views\\LostAduFound\\HomePage.cshtml",
+              "ViewState": "AgIAALQAAAAAAAAAAAAAAPUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T07:10:45.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegisterPage.cshtml",
+              "DocumentMoniker": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Views\\LostAduFound\\RegisterPage.cshtml",
+              "RelativeDocumentMoniker": "LostAduFound\\Views\\LostAduFound\\RegisterPage.cshtml",
+              "ToolTip": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Views\\LostAduFound\\RegisterPage.cshtml",
+              "RelativeToolTip": "LostAduFound\\Views\\LostAduFound\\RegisterPage.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAUwDEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T07:10:22.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginPage.cshtml",
+              "DocumentMoniker": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Views\\LostAduFound\\LoginPage.cshtml",
+              "RelativeDocumentMoniker": "LostAduFound\\Views\\LostAduFound\\LoginPage.cshtml",
+              "ToolTip": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Views\\LostAduFound\\LoginPage.cshtml",
+              "RelativeToolTip": "LostAduFound\\Views\\LostAduFound\\LoginPage.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T07:09:50.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Service.js",
+              "DocumentMoniker": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Scripts\\AngularScript\\Service.js",
+              "RelativeDocumentMoniker": "LostAduFound\\Scripts\\AngularScript\\Service.js",
+              "ToolTip": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Scripts\\AngularScript\\Service.js",
+              "RelativeToolTip": "LostAduFound\\Scripts\\AngularScript\\Service.js",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwD0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-21T07:07:50.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LostAduFoundLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Views\\Shared\\LostAduFoundLayout.cshtml",
+              "RelativeDocumentMoniker": "LostAduFound\\Views\\Shared\\LostAduFoundLayout.cshtml",
+              "ToolTip": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Views\\Shared\\LostAduFoundLayout.cshtml",
+              "RelativeToolTip": "LostAduFound\\Views\\Shared\\LostAduFoundLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T07:04:21.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Controller.js",
+              "DocumentMoniker": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Scripts\\AngularScript\\Controller.js",
+              "RelativeDocumentMoniker": "LostAduFound\\Scripts\\AngularScript\\Controller.js",
+              "ToolTip": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Scripts\\AngularScript\\Controller.js",
+              "RelativeToolTip": "LostAduFound\\Scripts\\AngularScript\\Controller.js",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAgwJkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-21T07:07:38.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "App.js",
+              "DocumentMoniker": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Scripts\\AngularScript\\App.js",
+              "RelativeDocumentMoniker": "LostAduFound\\Scripts\\AngularScript\\App.js",
+              "ToolTip": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Scripts\\AngularScript\\App.js",
+              "RelativeToolTip": "LostAduFound\\Scripts\\AngularScript\\App.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-21T07:06:45.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "LostAduFound\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "LostAduFound\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T07:04:10.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "LostAduFound\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "LostAduFound\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T07:00:24.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LostAduFoundController.cs",
+              "DocumentMoniker": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Controllers\\LostAduFoundController.cs",
+              "RelativeDocumentMoniker": "LostAduFound\\Controllers\\LostAduFoundController.cs",
+              "ToolTip": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Controllers\\LostAduFoundController.cs",
+              "RelativeToolTip": "LostAduFound\\Controllers\\LostAduFoundController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T06:59:07.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Web.config",
+              "RelativeDocumentMoniker": "LostAduFound\\Web.config",
+              "ToolTip": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Web.config",
+              "RelativeToolTip": "LostAduFound\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-21T06:58:13.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "db_context.cs",
+              "DocumentMoniker": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Models\\Context\\db_context.cs",
+              "RelativeDocumentMoniker": "LostAduFound\\Models\\Context\\db_context.cs",
+              "ToolTip": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Models\\Context\\db_context.cs",
+              "RelativeToolTip": "LostAduFound\\Models\\Context\\db_context.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T06:54:44.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Models.cs",
+              "DocumentMoniker": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Models\\Tables\\Models.cs",
+              "RelativeDocumentMoniker": "LostAduFound\\Models\\Tables\\Models.cs",
+              "ToolTip": "C:\\Users\\ME\\OneDrive\\Desktop\\skul\\Adu_LostnFound\\LostAduFound\\LostAduFound\\Models\\Tables\\Models.cs*",
+              "RelativeToolTip": "LostAduFound\\Models\\Tables\\Models.cs*",
+              "ViewState": "AgIAAD4AAAAAAAAAAAA0wEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T06:52:25.254Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

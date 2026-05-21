@@ -1,0 +1,247 @@
+﻿@{
+    Layout = "~/Views/Shared/LostAduFoundLayout.cshtml";
+}
+
+<div ng-controller="LostAduFoundController" ng-init="initAdminItemsPageFunc()" class="min-h-screen bg-slate-100">
+
+    <div class="bg-white border-b border-slate-200 sticky top-0 z-20">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-11 h-11 bg-blue-950 rounded-2xl flex items-center justify-center">
+                    <span class="text-white font-bold text-xl">L</span>
+                </div>
+                <div>
+                    <h1 class="font-bold text-blue-950 text-xl">Item Reports</h1>
+                    <p class="text-xs text-slate-500">Review lost and found reports</p>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-3">
+                <a href="/LostAduFound/AdminDashboard"
+                   class="bg-white border border-slate-300 hover:bg-slate-50 text-slate-700 px-5 py-2.5 rounded-xl font-semibold">
+                    Dashboard
+                </a>
+
+                <button ng-click="logoutFunc()"
+                        class="bg-blue-950 hover:bg-blue-900 text-white px-5 py-2.5 rounded-xl font-semibold shadow-sm">
+                    Logout
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 py-8 grid grid-cols-1 lg:grid-cols-5 gap-6">
+
+        <aside class="lg:col-span-1">
+            <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-5 sticky top-28">
+                <div class="pb-5 border-b border-slate-200">
+                    <p class="text-xs text-slate-500">Signed in as</p>
+                    <h2 class="text-lg font-bold text-slate-900">{{user.full_name}}</h2>
+                    <p class="text-xs text-slate-500 mt-1">{{user.email}}</p>
+                </div>
+
+                <nav class="mt-5 space-y-2">
+                    <a href="/LostAduFound/AdminDashboard"
+                       class="block hover:bg-slate-100 text-slate-700 px-4 py-3 rounded-xl font-semibold">
+                        Dashboard
+                    </a>
+
+                    <a href="/LostAduFound/AdminItemsPage"
+                       class="block bg-blue-950 text-white px-4 py-3 rounded-xl font-semibold">
+                        Item Reports
+                    </a>
+
+                    <a href="/LostAduFound/AdminClaimsPage"
+                       class="block hover:bg-slate-100 text-slate-700 px-4 py-3 rounded-xl font-semibold">
+                        Claims
+                    </a>
+
+                    <a href="/LostAduFound/AdminUsersPage"
+                       class="block hover:bg-slate-100 text-slate-700 px-4 py-3 rounded-xl font-semibold">
+                        Users
+                    </a>
+                </nav>
+            </div>
+        </aside>
+
+        <main class="lg:col-span-4 space-y-6">
+
+            <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-6">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                    <div>
+                        <h1 class="text-2xl font-bold text-slate-900">Pending Item Reports</h1>
+                        <p class="text-sm text-slate-500">Approve reports before they appear in the student item feed.</p>
+                    </div>
+
+                    <div class="flex flex-col md:flex-row gap-3">
+                        <input type="text"
+                               ng-model="adminItemSearch"
+                               placeholder="Search pending item..."
+                               class="w-full md:w-72 px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-900">
+
+                        <button ng-click="loadPendingItemsFunc()"
+                                class="bg-slate-100 hover:bg-slate-200 text-slate-700 px-5 py-3 rounded-xl font-semibold">
+                            Refresh
+                        </button>
+                    </div>
+                </div>
+
+                <div class="mt-6 overflow-x-auto">
+                    <table class="w-full text-sm">
+                        <thead>
+                            <tr class="border-b border-slate-200 text-left text-slate-500">
+                                <th class="py-4 px-3 font-bold">Image</th>
+                                <th class="py-4 px-3 font-bold">Item</th>
+                                <th class="py-4 px-3 font-bold">Reporter</th>
+                                <th class="py-4 px-3 font-bold">Category</th>
+                                <th class="py-4 px-3 font-bold">Location</th>
+                                <th class="py-4 px-3 font-bold">Status</th>
+                                <th class="py-4 px-3 font-bold text-right">Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr ng-repeat="item in pendingItems | filter:adminItemSearch"
+                                class="border-b border-slate-100 hover:bg-slate-50">
+                                <td class="py-4 px-3">
+                                    <div class="w-16 h-16 bg-slate-200 rounded-xl overflow-hidden flex items-center justify-center">
+                                        <img ng-if="item.image_path"
+                                             ng-src="{{item.image_path}}"
+                                             class="w-full h-full object-cover">
+
+                                        <span ng-if="!item.image_path"
+                                              class="text-xs text-slate-400">
+                                            No Image
+                                        </span>
+                                    </div>
+                                </td>
+
+                                <td class="py-4 px-3">
+                                    <p class="font-bold text-slate-900">{{item.item_name}}</p>
+                                    <p class="text-xs text-slate-500 max-w-xs line-clamp-2">
+                                        {{item.item_desc}}
+                                    </p>
+                                </td>
+
+                                <td class="py-4 px-3 text-slate-700">
+                                    {{item.reporter_name}}
+                                </td>
+
+                                <td class="py-4 px-3 text-slate-700">
+                                    {{item.category_name}}
+                                </td>
+
+                                <td class="py-4 px-3 text-slate-700">
+                                    {{item.location}}
+                                </td>
+
+                                <td class="py-4 px-3">
+                                    <span class="text-xs font-bold px-3 py-1 rounded-full"
+                                          ng-class="statusClassFunc(item.item_status)">
+                                        {{item.item_status}}
+                                    </span>
+                                </td>
+
+                                <td class="py-4 px-3">
+                                    <div class="flex justify-end gap-2">
+                                        <button ng-click="approveItemFunc(item.itemID)"
+                                                class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-xl font-semibold">
+                                            Approve
+                                        </button>
+
+                                        <button ng-click="rejectItemFunc(item.itemID)"
+                                                class="bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded-xl font-semibold">
+                                            Reject
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div ng-if="pendingItems.length === 0" class="py-20 text-center">
+                        <h3 class="text-lg font-bold text-slate-700">No pending item reports</h3>
+                        <p class="text-sm text-slate-500 mt-1">All submitted items have been reviewed.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-6">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                    <div>
+                        <h1 class="text-2xl font-bold text-slate-900">Approved Items</h1>
+                        <p class="text-sm text-slate-500">Items currently visible in the student item feed.</p>
+                    </div>
+
+                    <div class="flex flex-col md:flex-row gap-3">
+                        <input type="text"
+                               ng-model="approvedItemSearch"
+                               placeholder="Search approved item..."
+                               class="w-full md:w-72 px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-900">
+
+                        <button ng-click="loadApprovedItemsFunc()"
+                                class="bg-slate-100 hover:bg-slate-200 text-slate-700 px-5 py-3 rounded-xl font-semibold">
+                            Refresh
+                        </button>
+                    </div>
+                </div>
+
+                <div class="mt-6 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+                    <div ng-repeat="item in approvedItems | filter:approvedItemSearch"
+                         class="border border-slate-200 rounded-3xl overflow-hidden bg-white hover:shadow-lg transition">
+                        <div class="h-44 bg-slate-200 flex items-center justify-center">
+                            <img ng-if="item.image_path"
+                                 ng-src="{{item.image_path}}"
+                                 class="w-full h-full object-cover">
+
+                            <span ng-if="!item.image_path"
+                                  class="text-slate-400 text-sm">
+                                No Image
+                            </span>
+                        </div>
+
+                        <div class="p-5">
+                            <div class="flex items-start justify-between gap-2">
+                                <h3 class="font-bold text-slate-900 text-lg leading-tight">
+                                    {{item.item_name}}
+                                </h3>
+
+                                <span class="text-xs font-bold px-3 py-1 rounded-full"
+                                      ng-class="statusClassFunc(item.item_status)">
+                                    {{item.item_status}}
+                                </span>
+                            </div>
+
+                            <p class="text-sm text-slate-500 mt-2 line-clamp-2">
+                                {{item.item_desc}}
+                            </p>
+
+                            <div class="mt-4 space-y-1 text-sm text-slate-600">
+                                <p>
+                                    <span class="font-semibold">Reporter:</span>
+                                    {{item.reporter_name}}
+                                </p>
+
+                                <p>
+                                    <span class="font-semibold">Category:</span>
+                                    {{item.category_name}}
+                                </p>
+
+                                <p>
+                                    <span class="font-semibold">Location:</span>
+                                    {{item.location}}
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div ng-if="approvedItems.length === 0" class="py-20 text-center">
+                    <h3 class="text-lg font-bold text-slate-700">No approved items yet</h3>
+                    <p class="text-sm text-slate-500 mt-1">Approved reports will appear here.</p>
+                </div>
+            </div>
+
+        </main>
+    </div>
+</div>

@@ -1,0 +1,173 @@
+﻿@{
+    Layout = "~/Views/Shared/LostAduFoundLayout.cshtml";
+}
+<div  ng-init="initAdminClaimsPageFunc()" class="min-h-screen bg-slate-100">
+
+    <div class="bg-white border-b border-slate-200 sticky top-0 z-20">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-11 h-11 bg-blue-950 rounded-2xl flex items-center justify-center">
+                    <span class="text-white font-bold text-xl">L</span>
+                </div>
+                <div>
+                    <h1 class="font-bold text-blue-950 text-xl">Claim Verification</h1>
+                    <p class="text-xs text-slate-500">Review ownership proof and return items</p>
+                </div>
+            </div>
+
+            <button ng-click="logoutFunc()" class="bg-blue-950 hover:bg-blue-900 text-white px-5 py-2.5 rounded-xl font-semibold shadow-sm">
+                Logout
+            </button>
+        </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 py-8 grid grid-cols-1 lg:grid-cols-5 gap-6">
+
+        <aside class="lg:col-span-1">
+            <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-5 sticky top-28">
+                <div class="pb-5 border-b border-slate-200">
+                    <p class="text-xs text-slate-500">Signed in as</p>
+                    <h2 class="text-lg font-bold text-slate-900">{{user.full_name}}</h2>
+                    <p class="text-xs text-slate-500 mt-1">{{user.email}}</p>
+                </div>
+                <nav class="space-y-2">
+                    <a href="/LostAduFound/AdminDashboard" class="block hover:bg-slate-100 text-slate-700 px-4 py-3 rounded-xl font-semibold">
+                        Dashboard
+                    </a>
+
+                    <a href="/LostAduFound/AdminItemsPage" class="block hover:bg-slate-100 text-slate-700 px-4 py-3 rounded-xl font-semibold">
+                        Item Reports
+                    </a>
+
+                    <a href="/LostAduFound/AdminClaimsPage" class="block bg-blue-950 text-white px-4 py-3 rounded-xl font-semibold">
+                        Claims
+                    </a>
+
+                    <a href="/LostAduFound/AdminUsersPage" class="block hover:bg-slate-100 text-slate-700 px-4 py-3 rounded-xl font-semibold">
+                        Users
+                    </a>
+                </nav>
+            </div>
+        </aside>
+
+        <main class="lg:col-span-4">
+            <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-6">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                    <div>
+                        <h1 class="text-2xl font-bold text-slate-900">Pending Claims</h1>
+                        <p class="text-sm text-slate-500">Verify if the claimant is the real owner.</p>
+                    </div>
+
+                    <div class="flex gap-3">
+                        <input type="text"
+                               ng-model="adminClaimSearch"
+                               placeholder="Search claim..."
+                               class="w-full md:w-72 px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-900">
+
+                        <button ng-click="loadClaimsFunc()" class="bg-slate-100 hover:bg-slate-200 text-slate-700 px-5 py-3 rounded-xl font-semibold">
+                            Refresh
+                        </button>
+                    </div>
+                </div>
+
+                <div class="mt-6 grid grid-cols-1 xl:grid-cols-2 gap-5">
+                    <div ng-repeat="claim in pendingClaims | filter:adminClaimSearch" class="border border-slate-200 rounded-3xl p-5 bg-white hover:shadow-lg transition">
+                        <div class="flex gap-4">
+                            <div class="w-28 h-28 bg-slate-200 rounded-2xl overflow-hidden flex items-center justify-center shrink-0">
+                                <img ng-if="claim.image_path" ng-src="{{claim.image_path}}" class="w-full h-full object-cover">
+                                <span ng-if="!claim.image_path" class="text-xs text-slate-400">No Image</span>
+                            </div>
+
+                            <div class="flex-1">
+                                <div class="flex items-start justify-between gap-2">
+                                    <div>
+                                        <h3 class="text-lg font-bold text-slate-900">{{claim.item_name}}</h3>
+                                        <p class="text-xs text-slate-500">{{claim.location}}</p>
+                                    </div>
+
+                                    <span class="text-xs font-bold px-3 py-1 rounded-full bg-amber-100 text-amber-700">
+                                        {{claim.claim_status}}
+                                    </span>
+                                </div>
+
+                                <p class="text-sm text-slate-500 mt-3 line-clamp-2">{{claim.item_desc}}</p>
+                            </div>
+                        </div>
+
+                        <div class="mt-5 rounded-2xl bg-slate-50 border border-slate-200 p-4">
+                            <p class="text-xs font-bold text-slate-500 uppercase">Claimant</p>
+                            <h4 class="font-bold text-slate-900 mt-1">{{claim.claimer_name}}</h4>
+                            <p class="text-sm text-slate-500">{{claim.claimer_email}}</p>
+                        </div>
+
+                        <div class="mt-4 rounded-2xl bg-blue-50 border border-blue-100 p-4">
+                            <p class="text-xs font-bold text-blue-700 uppercase">Proof Description</p>
+                            <p class="text-sm text-slate-700 mt-2">{{claim.proof_desc}}</p>
+                        </div>
+
+                        <div class="mt-5 flex flex-col sm:flex-row gap-3">
+                            <button ng-click="approveClaimFunc(claim.claimID)"
+                                    class="w-full bg-green-600 hover:bg-green-700 text-white py-3 rounded-xl font-semibold">
+                                Approve Claim
+                            </button>
+
+                            <button ng-click="rejectClaimFunc(claim.claimID)"
+                                    class="w-full bg-red-600 hover:bg-red-700 text-white py-3 rounded-xl font-semibold">
+                                Reject Claim
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div ng-if="pendingClaims.length === 0" class="py-20 text-center">
+                    <h3 class="text-lg font-bold text-slate-700">No pending claims</h3>
+                    <p class="text-sm text-slate-500 mt-1">There are no ownership claims waiting for review.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-6 mt-6">
+                <h1 class="text-2xl font-bold text-slate-900">All Claims</h1>
+                <p class="text-sm text-slate-500 mt-1">Claim history and admin decisions.</p>
+
+                <div class="mt-6 overflow-x-auto">
+                    <table class="w-full text-sm">
+                        <thead>
+                            <tr class="border-b border-slate-200 text-left text-slate-500">
+                                <th class="py-4 px-3 font-bold">Item</th>
+                                <th class="py-4 px-3 font-bold">Claimant</th>
+                                <th class="py-4 px-3 font-bold">Proof</th>
+                                <th class="py-4 px-3 font-bold">Status</th>
+                                <th class="py-4 px-3 font-bold">Remarks</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr ng-repeat="claim in allClaims" class="border-b border-slate-100 hover:bg-slate-50">
+                                <td class="py-4 px-3 font-bold text-slate-900">{{claim.item_name}}</td>
+                                <td class="py-4 px-3">
+                                    <p class="font-semibold text-slate-800">{{claim.claimer_name}}</p>
+                                    <p class="text-xs text-slate-500">{{claim.claimer_email}}</p>
+                                </td>
+                                <td class="py-4 px-3 text-slate-600 max-w-sm">
+                                    {{claim.proof_desc}}
+                                </td>
+                                <td class="py-4 px-3">
+                                    <span class="text-xs font-bold px-3 py-1 rounded-full" ng-class="claimStatusClassFunc(claim.claim_status)">
+                                        {{claim.claim_status}}
+                                    </span>
+                                </td>
+                                <td class="py-4 px-3 text-slate-600">
+                                    {{claim.admin_remarks || 'No remarks'}}
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div ng-if="allClaims.length === 0" class="py-16 text-center">
+                        <h3 class="text-lg font-bold text-slate-700">No claims found</h3>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</div>

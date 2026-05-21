@@ -1,0 +1,55 @@
+﻿@{
+    Layout = "~/Views/Shared/LostAduFoundLayout.cshtml";
+}
+<div class="min-h-screen bg-slate-100 flex items-center justify-center px-4 py-10">
+
+    <div class="w-full max-w-lg">
+        <div class="text-center mb-8">
+            <div class="mx-auto w-16 h-16 bg-blue-900 rounded-2xl flex items-center justify-center shadow-lg">
+                <span class="text-white text-2xl font-bold">L</span>
+            </div>
+            <h1 class="text-3xl font-bold text-blue-950 mt-4">Create Account</h1>
+            <p class="text-slate-500 text-sm mt-1">Register using your Adamson University email</p>
+        </div>
+
+        <div class="bg-white rounded-3xl shadow-xl border border-slate-200 p-8">
+            <div class="grid grid-cols-1 gap-4">
+                <div>
+                    <label class="text-sm font-semibold text-slate-700">Student Number</label>
+                    <input type="text" ng-model="registerData.student_no" class="mt-2 w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-900">
+                </div>
+
+                <div>
+                    <label class="text-sm font-semibold text-slate-700">Full Name</label>
+                    <input type="text" ng-model="registerData.full_name" class="mt-2 w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-900">
+                </div>
+
+                <div>
+                    <label class="text-sm font-semibold text-slate-700">AdU Email</label>
+                    <input type="email" ng-model="registerData.email" class="mt-2 w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-900">
+                </div>
+
+                <div>
+                    <label class="text-sm font-semibold text-slate-700">Username</label>
+                    <input type="text" ng-model="registerData.username" class="mt-2 w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-900">
+                </div>
+
+                <div>
+                    <label class="text-sm font-semibold text-slate-700">Password</label>
+                    <input type="password" ng-model="registerData.password" class="mt-2 w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-900">
+                </div>
+
+                <button ng-click="registerFunc()" class="w-full bg-blue-950 hover:bg-blue-900 text-white py-3 rounded-xl font-semibold shadow-md transition">
+                    Create Account
+                </button>
+            </div>
+
+            <div class="mt-6 text-center">
+                <a href="/LostAduFound/LoginPage" class="text-blue-900 font-semibold hover:underline text-sm">Back to Login</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+

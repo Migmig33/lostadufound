@@ -1,0 +1,96 @@
+﻿@{
+    Layout = "~/Views/Shared/LostAduFoundLayout.cshtml";
+}
+
+
+<div ng-init="initReportPageFunc()" class="min-h-screen bg-slate-100 px-4 py-10">
+
+    <div class="max-w-3xl mx-auto">
+        <button ng-click="goHomePageFunc()" class="mb-6 text-blue-950 font-semibold hover:underline">
+            ← Back to Dashboard
+        </button>
+
+        <div class="bg-white rounded-3xl shadow-xl border border-slate-200 p-8">
+            <div class="text-center">
+                <h1 class="text-3xl font-bold text-blue-950">Report an Item</h1>
+                <p class="text-slate-500 mt-2">Submit details for a lost or found item</p>
+            </div>
+
+            <div class="mt-8 grid grid-cols-1 gap-5">
+                <div>
+                    <label class="text-sm font-bold text-slate-700">Item Status</label>
+                    <select ng-model="itemForm.item_status"
+                            class="mt-2 w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-blue-900">
+                        <option value="Found">Found Item</option>
+                        <option value="Lost">Lost Item</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="text-sm font-bold text-slate-700">Item Name</label>
+                    <input type="text"
+                           ng-model="itemForm.item_name"
+                           placeholder="Example: Blue Wallet, iPhone 13, Hydro Flask"
+                           class="mt-2 w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-900">
+                </div>
+
+                <div>
+                    <label class="text-sm font-bold text-slate-700">Category</label>
+                    <select ng-model="itemForm.categoryID"
+                            class="mt-2 w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-blue-900">
+                        <option value="">Select category</option>
+                        <option ng-repeat="category in categories" value="{{category.categoryID}}">
+                            {{category.category_name}}
+                        </option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="text-sm font-bold text-slate-700">Location</label>
+                    <select ng-model="itemForm.location"
+                            class="mt-2 w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-blue-900">
+                        <option value="">Select location</option>
+                        <option ng-repeat="location in locations" value="{{location}}">
+                            {{location}}
+                        </option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="text-sm font-bold text-slate-700">Description</label>
+                    <textarea ng-model="itemForm.item_desc"
+                              rows="5"
+                              placeholder="Describe the item. Do not reveal hidden ownership details if it is a found item."
+                              class="mt-2 w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-900"></textarea>
+                </div>
+
+                <div>
+                    <label class="text-sm font-bold text-slate-700">Upload Image</label>
+
+                    <div class="mt-2 border-2 border-dashed border-slate-300 rounded-3xl p-8 text-center bg-slate-50">
+                        <p class="text-sm font-semibold text-slate-700">Upload Item Image</p>
+                        <p class="text-xs text-slate-500 mt-1">PNG, JPG, JPEG up to 10MB</p>
+
+                        <input type="file"
+                               id="itemImage"
+                               accept="image/png, image/jpeg, image/jpg"
+                               class="mt-5 w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-blue-900">
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-3 pt-4">
+                    <button ng-click="goHomePageFunc()"
+                            class="w-full bg-white border border-slate-300 hover:bg-slate-50 text-slate-700 py-3 rounded-xl font-semibold">
+                        Cancel
+                    </button>
+
+                    <button ng-click="submitItemFunc()"
+                            class="w-full bg-blue-950 hover:bg-blue-900 text-white py-3 rounded-xl font-semibold shadow-md">
+                        Submit Item
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>

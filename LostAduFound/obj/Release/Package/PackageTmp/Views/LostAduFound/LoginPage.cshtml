@@ -1,0 +1,52 @@
+﻿@{
+    Layout = "~/Views/Shared/LostAduFoundLayout.cshtml";
+}
+
+<div  ng-init="initLoginPageFunc()" class="min-h-screen bg-slate-100 flex items-center justify-center px-4">
+
+    <div class="w-full max-w-md">
+        <div class="text-center mb-8">
+            <div class="mx-auto w-16 h-16 bg-blue-900 rounded-2xl flex items-center justify-center shadow-lg">
+                <span class="text-white text-2xl font-bold">L</span>
+            </div>
+            <h1 class="text-3xl font-bold text-blue-950 mt-4">LostAduFound</h1>
+            <p class="text-slate-500 text-sm mt-1">Adamson University Lost and Found Portal</p>
+        </div>
+
+        <div class="bg-white rounded-3xl shadow-xl border border-slate-200 p-8">
+            <h2 class="text-xl font-bold text-slate-900 text-center">Sign in to LostAduFound</h2>
+            <p class="text-sm text-slate-500 text-center mt-2">Use your account to continue</p>
+
+            <div class="mt-8 space-y-4">
+                <div>
+                    <label class="text-sm font-semibold text-slate-700">Username</label>
+                    <input type="text"
+                           ng-model="loginData.username"
+                           class="mt-2 w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-900"
+                           placeholder="Enter username">
+                </div>
+
+                <div>
+                    <label class="text-sm font-semibold text-slate-700">Password</label>
+                    <input type="password"
+                           ng-model="loginData.password"
+                           class="mt-2 w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-900"
+                           placeholder="Enter password">
+                </div>
+
+                <button ng-click="loginFunc()"
+                        class="w-full bg-blue-950 hover:bg-blue-900 text-white py-3 rounded-xl font-semibold shadow-md transition">
+                    Sign in with AdU Email
+                </button>
+            </div>
+
+            <div class="mt-6 text-center">
+                <p class="text-sm text-slate-500">
+                    Don't have an account?
+                    <a href="/LostAduFound/RegisterPage" class="text-blue-900 font-semibold hover:underline">Create one</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+</div>
